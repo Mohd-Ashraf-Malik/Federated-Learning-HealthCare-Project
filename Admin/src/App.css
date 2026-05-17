@@ -1,0 +1,415 @@
+.login-page {
+  min-height: 100vh;
+  display: grid;
+  place-items: center;
+  padding: 24px;
+  background: #eef3f2;
+}
+
+.login-panel,
+.form-card,
+.table-card,
+.metric-card,
+.workflow-card {
+  border: 1px solid #d4dfdc;
+  border-radius: 8px;
+  background: #ffffff;
+}
+
+.login-panel {
+  width: min(100%, 440px);
+  display: grid;
+  gap: 20px;
+  padding: 30px;
+  box-shadow: 0 18px 45px rgba(29, 46, 42, 0.08);
+}
+
+.admin-shell {
+  min-height: 100vh;
+  display: grid;
+  grid-template-columns: 250px minmax(0, 1fr);
+  background: #eef3f2;
+}
+
+.sidebar {
+  display: flex;
+  flex-direction: column;
+  gap: 28px;
+  padding: 24px 18px;
+  border-right: 1px solid #d4dfdc;
+  background: #ffffff;
+}
+
+.brand-block {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.brand-mark {
+  width: 42px;
+  height: 42px;
+  display: inline-grid;
+  place-items: center;
+  border-radius: 8px;
+  background: #1f7568;
+  color: #ffffff;
+  font-weight: 900;
+}
+
+.brand-block strong,
+.brand-block small {
+  display: block;
+}
+
+.brand-block small,
+.muted {
+  color: #60736e;
+}
+
+.side-nav {
+  display: grid;
+  gap: 7px;
+}
+
+.side-nav a {
+  padding: 11px 12px;
+  border-radius: 6px;
+  color: #435a54;
+  font-weight: 800;
+}
+
+.side-nav a.active,
+.side-nav a:hover {
+  background: #dfeeea;
+  color: #173c36;
+}
+
+.sidebar-footer {
+  display: grid;
+  gap: 10px;
+  margin-top: auto;
+  color: #40554f;
+  font-size: 14px;
+  font-weight: 700;
+}
+
+.page {
+  display: grid;
+  align-content: start;
+  gap: 20px;
+  min-width: 0;
+  padding: 28px;
+}
+
+.page-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+}
+
+.eyebrow {
+  margin: 0 0 6px;
+  color: #60736e;
+  font-size: 12px;
+  font-weight: 900;
+  letter-spacing: 0;
+  text-transform: uppercase;
+}
+
+h1,
+h2,
+p {
+  margin-top: 0;
+}
+
+h1 {
+  margin-bottom: 0;
+  color: #14221f;
+  font-size: 31px;
+  line-height: 1.12;
+}
+
+h2 {
+  margin-bottom: 14px;
+  color: #172a25;
+  font-size: 20px;
+}
+
+.form-stack,
+.form-grid {
+  display: grid;
+  gap: 14px;
+}
+
+.form-grid {
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+}
+
+.form-card {
+  padding: 20px;
+}
+
+label {
+  display: grid;
+  gap: 7px;
+  color: #33443f;
+  font-size: 14px;
+  font-weight: 750;
+}
+
+input,
+select,
+textarea {
+  width: 100%;
+  min-height: 42px;
+  padding: 10px 12px;
+  border: 1px solid #c6d4d0;
+  border-radius: 6px;
+  background: #ffffff;
+  color: #172026;
+  font: inherit;
+  outline: none;
+}
+
+textarea {
+  min-height: 92px;
+  resize: vertical;
+}
+
+input:focus,
+select:focus,
+textarea:focus {
+  border-color: #1f7568;
+  box-shadow: 0 0 0 3px rgba(31, 117, 104, 0.12);
+}
+
+button,
+.link-button {
+  min-height: 40px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  border: 1px solid transparent;
+  border-radius: 6px;
+  padding: 9px 14px;
+  font: inherit;
+  font-weight: 850;
+  cursor: pointer;
+}
+
+.primary-button {
+  background: #1f7568;
+  color: #ffffff;
+}
+
+.primary-button:disabled {
+  cursor: not-allowed;
+  opacity: 0.65;
+}
+
+.ghost-button,
+.table-actions button {
+  border-color: #c6d4d0;
+  background: #ffffff;
+  color: #20312d;
+}
+
+.form-actions {
+  display: flex;
+  align-items: end;
+  gap: 10px;
+}
+
+.message {
+  margin: 0;
+  padding: 10px 12px;
+  border-radius: 6px;
+  font-size: 14px;
+}
+
+.message.error {
+  border: 1px solid #e2beb8;
+  background: #fff1ee;
+  color: #8a2f23;
+}
+
+.message.info {
+  border: 1px solid #c5dccf;
+  background: #effaf3;
+  color: #275d3c;
+}
+
+.metric-grid {
+  display: grid;
+  grid-template-columns: repeat(5, minmax(0, 1fr));
+  gap: 14px;
+}
+
+.metric-card {
+  padding: 18px;
+}
+
+.metric-card span {
+  display: block;
+  color: #60736e;
+  font-size: 13px;
+  font-weight: 800;
+}
+
+.metric-card strong {
+  display: block;
+  margin-top: 12px;
+  color: #13211e;
+  font-size: 32px;
+}
+
+.workflow-card {
+  display: grid;
+  gap: 10px;
+  padding: 16px;
+}
+
+.workflow-card a {
+  padding: 14px;
+  border: 1px solid #d4dfdc;
+  border-radius: 6px;
+  color: #173c36;
+  font-weight: 850;
+}
+
+.table-card {
+  overflow-x: auto;
+}
+
+.section-heading {
+  padding: 18px 18px 0;
+}
+
+.filter-row {
+  display: grid;
+  grid-template-columns: minmax(220px, 1fr) 190px;
+  gap: 12px;
+  padding: 16px;
+  border-bottom: 1px solid #e5ecea;
+}
+
+table {
+  width: 100%;
+  min-width: 760px;
+  border-collapse: collapse;
+}
+
+th,
+td {
+  padding: 14px 16px;
+  border-bottom: 1px solid #e5ecea;
+  text-align: left;
+  vertical-align: middle;
+}
+
+th {
+  color: #60736e;
+  font-size: 12px;
+  text-transform: uppercase;
+}
+
+td strong,
+td small {
+  display: block;
+}
+
+td small {
+  color: #60736e;
+  font-size: 12px;
+}
+
+.table-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.status {
+  display: inline-flex;
+  align-items: center;
+  min-height: 26px;
+  padding: 4px 9px;
+  border-radius: 999px;
+  font-size: 12px;
+  font-weight: 900;
+}
+
+.status.active {
+  background: #dff2e6;
+  color: #1b6239;
+}
+
+.status.inactive {
+  background: #f4e1df;
+  color: #8a2f23;
+}
+
+.two-column {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 20px;
+}
+
+.checkbox-group {
+  display: grid;
+  gap: 8px;
+  padding: 12px;
+  border: 1px solid #d4dfdc;
+  border-radius: 6px;
+}
+
+.checkbox-row {
+  grid-template-columns: 18px 1fr;
+  align-items: center;
+}
+
+.checkbox-row input {
+  min-height: auto;
+}
+
+@media (max-width: 1050px) {
+  .admin-shell {
+    grid-template-columns: 1fr;
+  }
+
+  .sidebar {
+    border-right: 0;
+    border-bottom: 1px solid #d4dfdc;
+  }
+
+  .side-nav {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .metric-grid,
+  .two-column {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 720px) {
+  .page,
+  .login-panel {
+    padding: 18px;
+  }
+
+  .page-header {
+    align-items: stretch;
+    flex-direction: column;
+  }
+
+  .metric-grid,
+  .form-grid,
+  .filter-row,
+  .two-column,
+  .side-nav {
+    grid-template-columns: 1fr;
+  }
+}
